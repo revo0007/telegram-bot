@@ -1,7 +1,7 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = "8600265673:AAHIkqcLReQnBvZmUXyZYFz3x9orPZZ1Qbk"
+TOKEN = "PUT_TOKEN_HERE"
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("Bot ready 🚀\nUse /trade")
